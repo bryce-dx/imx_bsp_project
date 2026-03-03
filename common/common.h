@@ -6,6 +6,7 @@
 #define TRUE 1
 #define FALSE 0
 
+#define DELAY_10MS      10
 #define DELAY_500MS     500
 #define DELAY_1S        1000
 #define DELAY_2S        2000

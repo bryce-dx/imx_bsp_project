@@ -26,6 +26,7 @@ INCDIRS 		:= imx6ull \
 				   bsp/delay \
 				   bsp/led  \
 				   bsp/gpio \
+				   bsp/key \
 				   common
 
 # 源文件路径变量
@@ -33,6 +34,7 @@ SRCDIRS			:= project \
 				   bsp/clk \
 				   bsp/delay \
 				   bsp/led  \
+				   bsp/key \
 				   bsp/gpio
 
 # 头文件 & 源文件路径变量
